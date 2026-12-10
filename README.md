@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud In-Memory Database Banner" width="100%" />
+</p>
+
 # Awesome-Cloud-In-Memory-Database
 
-## Top Cloud In-Memory Database Tools Ecosystem
+## ⚡ Top Cloud In-Memory Database, Distributed Cache &amp; Redis/Valkey Tools Ecosystem
 
 
 
@@ -114,7 +118,7 @@ This repository tracks the modern Cloud In-Memory Database landscape across two 
 
 
 
-> The global In-Memory Database and Distributed Cache market exceeds **$11.5 billion+** in 2026 and is projected to surpass **$26 billion by 2033** (**12.4%+ CAGR**), catalyzed by AI semantic caching, real-time personalization, and the Linux Foundation's **Valkey** ecosystem shift. Hyperscale and enterprise leaders (**SAP HANA Cloud**, **Amazon ElastiCache**, **Azure Managed Redis**, **Redis Cloud**, **MongoDB Atlas**, **Couchbase Capella**, **SingleStore**, **Aerospike**) alongside serverless/modern clouds (**Upstash**, **Dragonfly Cloud**) anchor commercial adoption, while open-source engines (**Valkey**, **Dragonfly**, **Microsoft Garnet**, **Memcached**, **Apache Ignite**, **Kvrocks**) give engineers sovereign, high-throughput memory infrastructure.
+> 📈 **Market Size &amp; Concentration:** The global **In-Memory Database and Distributed Cache** market exceeds **$11.5 billion+** in 2026 and is projected to surpass **$26 billion by 2033** (**12.4%+ CAGR**), catalyzed by AI semantic caching, real-time personalization, and the Linux Foundation's **Valkey** ecosystem shift. The sector is **moderately fragmented** rather than winner-take-all: hyperscale cloud providers (**Amazon ElastiCache**, **Azure Managed Redis**) and enterprise incumbents (**SAP HANA Cloud**) hold large shares, while specialized memory-first platforms (**Redis Cloud**, **MongoDB Atlas**, **Couchbase Capella**, **SingleStore**) and open-source/serverless challengers (**Valkey**, **Dragonfly**, **Microsoft Garnet**, **Apache Ignite**) compete aggressively on latency, cost-efficiency, and developer experience.
 
 
 
@@ -147,3 +151,55 @@ Below is a detailed comparison of commercial Cloud In-Memory Databases, Managed 
 | **[Couchbase Capella](https://couchbase.com)** | **~$1B+ Public Market Cap** (NASDAQ: BASE) | 🛋️ Memory-first distributed NoSQL & JSON database cloud delivering sub-millisecond key-value caching alongside SQL++ queries and Vector Search. | Memory-first Key-Value, JSON Document, SQL++, Full-Text & Vector Search, Mobile Sync | **Pay-as-you-go** (Basic/Developer Pro from **~$0.22–$0.36/node-hr**; Enterprise custom-quoted) | **Permanent Free Tier**: Free forever developer cluster + **30-day free trial** with **$100 in credits** |
 
 | **[SingleStore Helios](https://singlestore.com)** | **$1.3B+ Valuation** ($460M+ raised, private unicorn) | ⚡ Distributed, cloud-native in-memory rowstore + disk-backed columnstore HTAP database built for real-time SQL, JSON, and AI vector apps. | ANSI SQL, In-Memory Rowstore, Columnstore, Vector Search, Full-Text, Kafka pipelines | **Compute-based** (Standard from **~$0.75–$1.20/hr** per unit; Enterprise & BYOC custom-quoted) | **Permanent Free Tier**: **Free Shared Tier** (up to 1 GB storage + compute quota) + **$600 in free trial credits** |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+> 🌟 All open-source in-memory databases, distributed caches, and caching libraries below are **sorted by GitHub stars (descending)**. Click any star badge to view its stargazers.
+
+| Project | GitHub Stars | Focus &amp; Core Architecture | Language |
+|:---|:---|:---|:---|
+| **[Redis](https://github.com/redis/redis)** | [![GitHub stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers) | 🔴 Classic in-memory key-value data structure store, cache, message broker, and streaming engine (`RESP2/RESP3`). | C |
+| **[DuckDB](https://github.com/duckdb/duckdb)** | [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) | 🦆 High-performance in-process, memory-first analytical SQL OLAP database with vectorized execution. | C++ |
+| **[Dragonfly](https://github.com/dragonflydb/dragonfly)** | [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers) | 🐉 Modern multi-threaded, shared-nothing Redis &amp; Memcached-compatible in-memory datastore built for vertical scaling. | C++ |
+| **[Valkey](https://github.com/valkey-io/valkey)** | [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers) | 🛡️ Linux Foundation-backed open-source, high-performance key-value &amp; distributed cache (community fork of Redis). | C |
+| **[Caffeine](https://github.com/ben-manes/caffeine)** | [![GitHub stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers) | ☕ High-performance, near-optimal in-memory caching library for Java using Window TinyLfu eviction. | Java |
+| **[Memcached](https://github.com/memcached/memcached)** | [![GitHub stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers) | ⚡ Battle-tested, multi-threaded distributed memory object caching system for speeding up dynamic web apps. | C |
+| **[KeyDB](https://github.com/EQ-Alpha/KeyDB)** | [![GitHub stars](https://img.shields.io/github/stars/EQ-Alpha/KeyDB?style=social&color=white)](https://github.com/EQ-Alpha/KeyDB/stargazers) | 🔑 High-performance, multi-threaded fork of Redis with active-active replication and FLASH storage support. | C++ |
+| **[Microsoft Garnet](https://github.com/microsoft/garnet)** | [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers) | 💎 Remote cache-store from Microsoft Research with `RESP` compatibility, tiered storage, and Tsavorite engine. | C# |
+| **[Hazelcast](https://github.com/hazelcast/hazelcast)** | [![GitHub stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers) | ⚙️ Distributed in-memory data grid (IMDG) and real-time stream processing platform. | Java |
+| **[Apache Ignite](https://github.com/apache/ignite)** | [![GitHub stars](https://img.shields.io/github/stars/apache/ignite?style=social&color=white)](https://github.com/apache/ignite/stargazers) | 🔥 Distributed memory-centric database and compute platform for ACID transactions and SQL at scale. | Java |
+| **[Apache Kvrocks](https://github.com/apache/kvrocks)** | [![GitHub stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers) | 🪨 Distributed key-value NoSQL database using RocksDB for storage while maintaining Redis `RESP` compatibility. | C++ |
+| **[Tarantool](https://github.com/tarantool/tarantool)** | [![GitHub stars](https://img.shields.io/github/stars/tarantool/tarantool?style=social&color=white)](https://github.com/tarantool/tarantool/stargazers) | 🕷️ In-memory computing platform combining a Lua application server with an ACID-compliant database. | C |
+| **[Memgraph](https://github.com/memgraph/memgraph)** | [![GitHub stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers) | 🕸️ High-throughput, real-time in-memory graph database compatible with Neo4j Cypher and streaming pipelines. | C++ |
+| **[Redict](https://github.com/redict/redict)** | [![GitHub stars](https://img.shields.io/github/stars/redict/redict?style=social&color=white)](https://github.com/redict/redict/stargazers) | 🔓 Copyleft (LGPL-3.0) distributed key-value store forked from Redis 7.2.4 for open-source sustainability. | C |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=valkey-io/valkey,dragonflydb/dragonfly,microsoft/garnet,apache/kvrocks&type=Date)](https://star-history.com/#valkey-io/valkey&dragonflydb/dragonfly&microsoft/garnet&apache/kvrocks&Date)
+
+---
+
+## 💖 Support
+
+If you find this repository helpful for evaluating **Cloud In-Memory Databases**, **Distributed Caches**, or **Redis/Valkey** alternatives, please consider giving it a ⭐!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to:
+- ➕ Add a new **Cloud In-Memory Database** or **Open-Source** engine.
+- 💰 Update **pricing**, **free tier limits**, or **company valuation** figures.
+- 🐛 Fix broken links or outdated benchmarks.
+
+---
+
+## ⚖️ Disclaimer
+
+> Pricing, free tier limits, and company valuations/market caps are sourced from public documentation and financial disclosures and may change over time. Always verify current pricing on the respective vendor's official website.
