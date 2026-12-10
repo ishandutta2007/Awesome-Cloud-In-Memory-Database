@@ -10,21 +10,21 @@
 
 <p align="center">
 
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-  <img src="https://shields.io" alt="Stars"/>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-In-Memory-Database?style=flat-square" alt="Stars"/>
 
-  <img src="https://shields.io" alt="Forks"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-In-Memory-Database?style=flat-square" alt="Forks"/>
 
-  <img src="https://shields.io" alt="Issues"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-In-Memory-Database?style=flat-square" alt="Issues"/>
 
-  <img src="https://shields.io" alt="License"/>
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-In-Memory-Database?style=flat-square" alt="License"/>
 
-  <img src="https://shields.io" alt="PRs Welcome"/>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
 
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </p>
 
@@ -181,13 +181,17 @@ Below is a detailed comparison of commercial Cloud In-Memory Databases, Managed 
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=valkey-io/valkey,dragonflydb/dragonfly,microsoft/garnet,apache/kvrocks&type=Date)](https://star-history.com/#valkey-io/valkey&dragonflydb/dragonfly&microsoft/garnet&apache/kvrocks&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-In-Memory-Database&type=date&legnnd=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-In-Memory-Database&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful for evaluating **Cloud In-Memory Databases**, **Distributed Caches**, or **Redis/Valkey** alternatives, please consider giving it a ⭐!
+Thank you for checking out **Awesome-Cloud-In-Memory-Database**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it for your own reference
+- 📢 **Sharing** it with your team and the community
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
